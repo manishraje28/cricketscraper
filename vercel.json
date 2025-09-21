@@ -1,8 +1,1 @@
-{
-    "rewrites": [
-        {
-            "source": "/(.*)",
-            "destination": "/cricket_de_webscrapping-main/cricket.html"
-        }
-    ]
-}
+{ "rewrites": [{ "source": "/(.*)", "destination": "/" }] }
